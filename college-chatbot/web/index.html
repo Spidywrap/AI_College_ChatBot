@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Chatbot</title>
+</head>
+<body>
+<h2>College Enquiry Chatbot</h2>
+
+<input id="userInput" placeholder="Ask something...">
+<button onclick="send()">Send</button>
+
+<p id="response"></p>
+
+<script>
+function send() {
+    let input = document.getElementById("userInput").value;
+
+    if(input.includes("course")) {
+        document.getElementById("response").innerText = "We offer B.Tech, BCA, B.Sc, MBA";
+    }
+    else if(input.includes("admission")) {
+        document.getElementById("response").innerText = "Admissions start in June";
+    }
+    else {
+        document.getElementById("response").innerText = "Please ask another question";
+    }
+}
+</script>
+
+</body>
+</html>
